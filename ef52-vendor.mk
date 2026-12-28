@@ -27,7 +27,6 @@ PRODUCT_COPY_FILES += \
     vendor/pantech/ef52/proprietary/vendor/etc/firmware_ef52s/vidc.b01:$(TARGET_COPY_OUT_VENDOR)/etc/firmware_ef52s/vidc.b01 \
     vendor/pantech/ef52/proprietary/vendor/etc/firmware_ef52s/vidc.mdt:$(TARGET_COPY_OUT_VENDOR)/etc/firmware_ef52s/vidc.mdt \
     vendor/pantech/ef52/proprietary/vendor/etc/firmware_ef52s/vidcfw.elf:$(TARGET_COPY_OUT_VENDOR)/etc/firmware_ef52s/vidcfw.elf \
-    vendor/pantech/ef52/proprietary/vendor/lib/hw/camera.msm8960.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/camera.msm8960.so \
     vendor/pantech/ef52/proprietary/vendor/lib/hw/sensors.msm8960.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/sensors.msm8960.so \
     vendor/pantech/ef52/proprietary/vendor/lib/hw/sensors_native_hal.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/sensors_native_hal.so \
     vendor/pantech/ef52/proprietary/vendor/lib/hw/sensors_qcom.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/sensors_qcom.so \
